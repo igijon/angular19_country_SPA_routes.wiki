@@ -1,4 +1,3 @@
-Aquí tienes un **itinerario de aprendizaje de un mes** para el desarrollo de una aplicación web utilizando **SCRUM**. Se estructura en **4 semanas**, con actividades que fomentan el trabajo en equipo, la colaboración entre alumnos de distintos grupos o centros y el uso de herramientas como **GitHub** y el **aula virtual**.  
 
 ---
 
